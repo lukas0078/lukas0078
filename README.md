@@ -1,18 +1,22 @@
-<h1 align="center">Olá, eu sou o Lukas 👋</h1>
+# Olá, eu sou o Lukas
 
-<p align="center">Projetos de programação e exercícios em Java.</p>
+**Desenvolvimento de sistemas web para saúde e assistência social.**
 
-<p align="center">
-  <img alt="Java" src="https://img.shields.io/badge/Java-B4232A?style=for-the-badge">
-</p>
+Trabalhei em projetos que organizam fluxos de atendimento, agendamento, estoque e relatórios. Busco uma oportunidade em desenvolvimento de software.
 
-## Meus projetos
+## Projetos em destaque
 
-### Exercícios de programação em Java
+| Projeto | Estrutura e fluxos |
+| --- | --- |
+| **Hospital · Censo hospitalar** | Registro de internações, atualização da situação dos atendimentos e visão consolidada do censo para acompanhamento pela equipe. |
+| **Farmácia hospitalar** | Organização da farmácia central e do almoxarifado, com controle de estoque por setor e relatórios em PDF e Word filtrados por período. |
+| **Regulação em saúde** | Fluxo de solicitação, lista de espera e agendamento de consultas e exames. As equipes acompanham vagas e a evolução das solicitações ao longo do atendimento. |
+| **Centro · Assistência social** | Fluxos de recepção, fila, acompanhamento familiar e encaminhamentos, com módulos para atividades de convivência e indicadores de atendimento. |
 
-Programas de console em que pratico entrada de dados, cálculos e condições com problemas do dia a dia.
+## Tecnologias e prática
 
-- **Estimativa de download.** Um exercício com tamanho de arquivo e velocidade da conexão para estimar o tempo de download em minutos.
-- **Orçamento de pintura.** Um programa que estima a quantidade de tinta e compara custos de latas e galões a partir da área informada.
+**Next.js · Supabase · Git/GitHub · Java**
 
-[Ver meus repositórios](https://github.com/lukas0078?tab=repositories)
+Nos exercícios de console em Java, pratiquei entrada de dados e cálculos em exemplos como estimativa de tempo de download e orçamento de pintura.
+
+[Ver meus repositórios públicos](https://github.com/lukas0078?tab=repositories)
