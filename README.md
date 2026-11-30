@@ -1,8 +1,12 @@
-# Olá, eu sou o Lukas
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:081521,100:115E59&amp;height=106&amp;text=Lukas&amp;fontColor=5EEAD4&amp;fontSize=50&amp;fontAlignY=54" width="100%" alt="Lukas">
+</p>
 
-**Desenvolvimento de sistemas web para saúde e assistência social.**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=3200&amp;pause=1200&amp;color=2DD4BF&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=Desenvolvimento+de+software;Sa%C3%BAde+e+assist%C3%AAncia+social" width="560" alt="Desenvolvimento de software para saúde e assistência social">
+</p>
 
-Trabalhei em projetos que organizam fluxos de atendimento, agendamento, estoque e relatórios. Busco uma oportunidade em desenvolvimento de software.
+<p align="center">Trabalhei em sistemas web que organizam fluxos de atendimento, agendamento, estoque e relatórios. Busco uma oportunidade em desenvolvimento de software.</p>
 
 ## Projetos em destaque
 
@@ -13,6 +17,17 @@ Trabalhei em projetos que organizam fluxos de atendimento, agendamento, estoque 
 | **Regulação em saúde** | Fluxo de solicitação, lista de espera e agendamento de consultas e exames. As equipes acompanham vagas e a evolução das solicitações ao longo do atendimento. |
 | **Centro · Assistência social** | Fluxos de recepção, fila, acompanhamento familiar e encaminhamentos, com módulos para atividades de convivência e indicadores de atendimento. |
 
-## Tecnologias
 
-**Next.js · Supabase · Git/GitHub**
+## Linguagens
+
+![TypeScript](https://img.shields.io/badge/TypeScript-115E59?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-115E59?style=for-the-badge&logo=javascript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-115E59?style=for-the-badge&logo=postgresql&logoColor=white)
+
+## Interface e ferramentas
+
+![HTML](https://img.shields.io/badge/HTML-152D3B?style=flat-square&logo=html5&logoColor=5EEAD4)
+![CSS](https://img.shields.io/badge/CSS-152D3B?style=flat-square&logo=css&logoColor=5EEAD4)
+![Next.js](https://img.shields.io/badge/Next.js-152D3B?style=flat-square&logo=nextdotjs&logoColor=5EEAD4)
+![Supabase](https://img.shields.io/badge/Supabase-152D3B?style=flat-square&logo=supabase&logoColor=5EEAD4)
+![Git](https://img.shields.io/badge/Git-152D3B?style=flat-square&logo=git&logoColor=5EEAD4)
