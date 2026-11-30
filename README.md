@@ -27,6 +27,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-115E59?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-115E59?style=for-the-badge&logo=javascript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-115E59?style=for-the-badge&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-115E59?style=for-the-badge&logo=python&logoColor=white)
 
 ## Interface e ferramentas
 
