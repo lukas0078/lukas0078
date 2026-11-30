@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=3200&amp;pause=1200&amp;color=2DD4BF&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=Desenvolvimento+de+software;Sa%C3%BAde+e+assist%C3%AAncia+social" width="560" alt="Desenvolvimento de software para saúde e assistência social">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=3200&amp;pause=1200&amp;color=2DD4BF&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=Desenvolvedor" width="560" alt="Desenvolvedor">
 </p>
 
 <p align="center">Trabalhei em sistemas web que organizam fluxos de atendimento, agendamento, estoque e relatórios. Busco uma oportunidade em desenvolvimento de software.</p>
