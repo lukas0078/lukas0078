@@ -8,6 +8,10 @@
 
 <p align="center">Trabalhei em sistemas web que organizam fluxos de atendimento, agendamento, estoque e relatórios. Busco uma oportunidade em desenvolvimento de software.</p>
 
+<p align="center">
+  <a href="https://lukas0078-portfolio.rufinolukas0.chatgpt.site"><img src="https://img.shields.io/badge/Ver_meu_portf%C3%B3lio-115E59?style=for-the-badge" alt="Ver meu portfólio" width="220"></a>
+</p>
+
 ## Projetos em destaque
 
 | Projeto | Estrutura e fluxos |
