@@ -31,3 +31,10 @@
 ![Next.js](https://img.shields.io/badge/Next.js-152D3B?style=flat-square&logo=nextdotjs&logoColor=5EEAD4)
 ![Supabase](https://img.shields.io/badge/Supabase-152D3B?style=flat-square&logo=supabase&logoColor=5EEAD4)
 ![Git](https://img.shields.io/badge/Git-152D3B?style=flat-square&logo=git&logoColor=5EEAD4)
+
+
+## Atividade no GitHub
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=lukas0078&amp;background=102C32&amp;border=407569&amp;stroke=325C57&amp;ring=2DD4BF&amp;fire=5EEAD4&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=7AE3CB&amp;sideLabels=D9F0E9&amp;dates=C5E1DB&amp;locale=pt_BR" width="495" alt="Total de contribuições, sequência atual e maior sequência no GitHub de lukas0078">
+</p>
