@@ -13,10 +13,6 @@ Trabalhei em projetos que organizam fluxos de atendimento, agendamento, estoque 
 | **Regulação em saúde** | Fluxo de solicitação, lista de espera e agendamento de consultas e exames. As equipes acompanham vagas e a evolução das solicitações ao longo do atendimento. |
 | **Centro · Assistência social** | Fluxos de recepção, fila, acompanhamento familiar e encaminhamentos, com módulos para atividades de convivência e indicadores de atendimento. |
 
-## Tecnologias e prática
+## Tecnologias
 
-**Next.js · Supabase · Git/GitHub · Java**
-
-Nos exercícios de console em Java, pratiquei entrada de dados e cálculos em exemplos como estimativa de tempo de download e orçamento de pintura.
-
-[Ver meus repositórios públicos](https://github.com/lukas0078?tab=repositories)
+**Next.js · Supabase · Git/GitHub**
